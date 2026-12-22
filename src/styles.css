@@ -1,3 +1,23 @@
 ﻿@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
 @import 'tailwindcss';
 body { margin: 0; font-family: Poppins, 'Microsoft JhengHei', sans-serif; }
+
+/* Rendered Markdown (ex-markdown-editor preview). Global because [innerHTML] content gets no component style scoping. */
+.ex-markdown { color: var(--color-slate-700); line-height: 1.85; }
+.ex-markdown > * + * { margin-top: 0.9em; }
+.ex-markdown h1, .ex-markdown h2, .ex-markdown h3 { color: var(--color-slate-900); font-weight: 700; line-height: 1.4; margin-top: 1.4em; }
+.ex-markdown h1 { font-size: 1.6rem; }
+.ex-markdown h2 { font-size: 1.3rem; }
+.ex-markdown h3 { font-size: 1.1rem; }
+.ex-markdown ul { list-style: disc; padding-left: 1.5em; }
+.ex-markdown ol { list-style: decimal; padding-left: 1.5em; }
+.ex-markdown a { color: var(--color-cyan-600); text-decoration: underline; }
+.ex-markdown blockquote { border-left: 3px solid var(--color-cyan-200); padding-left: 1em; color: var(--color-slate-500); font-style: italic; }
+.ex-markdown code { background: var(--color-slate-100); border-radius: 4px; padding: 0.1em 0.35em; font-size: 0.9em; }
+.ex-markdown pre { background: var(--color-slate-900); color: var(--color-slate-100); border-radius: 10px; padding: 1em 1.2em; overflow-x: auto; }
+.ex-markdown pre code { background: none; padding: 0; color: inherit; }
+.ex-markdown table { border-collapse: collapse; width: 100%; font-size: 0.95em; }
+.ex-markdown th, .ex-markdown td { border: 1px solid var(--color-slate-200); padding: 0.45em 0.8em; text-align: left; }
+.ex-markdown th { background: var(--color-slate-50); font-weight: 600; }
+.ex-markdown img { max-width: 100%; border-radius: 8px; }
+.ex-markdown hr { border-color: var(--color-slate-200); }
